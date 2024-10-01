@@ -1,1 +1,1 @@
-[Home](../) \> sdk
+[Home](../wiki) \> sdk
