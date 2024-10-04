@@ -11,6 +11,5 @@
 | 12.1 | 24 | 35 | 21.4.7075529 | 23 | 8 ~ 15 |
 | 12.2 | 24 | 35 | 21.4.7075529 | 23 | 8 ~ 15 |
 
-¹ Utilizando a gambiarra do vídeo [Do ZERO ao FUNCIONANDO! Delphi 10.3.3CE com SDK 29](https://www.youtube.com/watch?v=RRMPuZxi0fI)
-
-² Alterando manualmente o NDK Platform para 19 e então, no android.manifest.template.xml definir o minSDKVersion="19"
+* ¹ Utilizando a gambiarra do vídeo [Do ZERO ao FUNCIONANDO! Delphi 10.3.3CE com SDK 29](https://www.youtube.com/watch?v=RRMPuZxi0fI)
+* ² Alterando manualmente o NDK Platform para 19 e então, no android.manifest.template.xml definir o minSDKVersion="19"
