@@ -8,8 +8,8 @@
 | 10.4.2 | 20 | 31 | 20.1.5948944 | 19 | 6 ~ 12 |
 | 11.3 | 20 | 33 | 21.0.6113669 | 19 | 6² ~ 13 |
 | 12.0 | 24 | 34 | 21.4.7075529 | 23 | 8 ~ 14 |
-| 12.1 | 24 | 35 | 21.4.7075529 | 23 | 8 ~ 15 |
-| 12.2 | 24 | 35 | 21.4.7075529 | 23 | 8 ~ 15 |
+| 12.1 | 24 | 35 | 21.4.7075529 | 23 | 8 ~ 14 |
+| 12.2 | 24 | 35 | 21.4.7075529 | 23 | 8 ~ 14 |
 
 * ¹ Utilizando a gambiarra do vídeo [Do ZERO ao FUNCIONANDO! Delphi 10.3.3CE com SDK 29](https://www.youtube.com/watch?v=RRMPuZxi0fI)
 * ² Alterando manualmente o NDK Platform para 19 e então, no android.manifest.template.xml definir o minSDKVersion="19"
