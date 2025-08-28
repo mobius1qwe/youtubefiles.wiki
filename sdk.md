@@ -93,3 +93,5 @@ Valores de configuração padrão da IDE
 * [3] Debug no Android não funciona na versão 12.2 em diante
 
 </details>
+
+Link para download do Java(JDK): https://www.openlogic.com/openjdk-downloads
