@@ -28,8 +28,7 @@ Valores de configuração padrão da IDE
  - Versões do Android: 6 a 12
 
 * requer pasta `tools\bin` dentro da pasta do SDK para poder permitir a configuração do SDK.
-  - se você tiver usando a versão mais recente do Android Studio, pode simplesmente copiar o `avdmanager.bat` do `cmdline-tools\bin` para a pasta `tools\bin` para que o delphi desbloqueie a primeira tela, depois ele consegue achar os arquivos dentro das pastas certas.
-
+  - caso esteja usando uma versão do Android Studio que não cria essa pasta, pegue os arquivos [aqui](https://github.com/mobius1qwe/youtubefiles/blob/main/SDKs/tools) 
 </details>
 <details>
 <summary>Delphi 11.3</summary>
