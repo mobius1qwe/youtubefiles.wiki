@@ -27,7 +27,7 @@ Valores de configuração padrão da IDE
  - JAVA: OpenJDK 8.0.242.08
  - Versões do Android: 6 a 12
 
-* requer pasta `tools\bin` dentro da pasta do SDK para poder permitir a configuração do SDK.
+* requer o arquivo `android.bat` dentro da pasta `tools` dentro da pasta do SDK para poder permitir a configuração do SDK.
   - caso esteja usando uma versão do Android Studio que não cria essa pasta, pegue os arquivos [aqui](https://github.com/mobius1qwe/youtubefiles/blob/main/SDKs/tools) 
 </details>
 <details>
